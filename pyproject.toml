@@ -1,0 +1,27 @@
+[project]
+name = "claude-with-asana-and-kibela"
+version = "0.1.0"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+markers = [
+    "readonly: GET のみ実行するテスト（API 書き込みなし）",
+    "unit: API 通信なし・ファイルシステムのみのテスト",
+]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 120
+
+[tool.ruff.lint]
+select = [
+    "E",   # pycodestyle errors
+    "F",   # pyflakes
+    "I",   # isort
+    "UP",  # pyupgrade
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.15.8",
+]

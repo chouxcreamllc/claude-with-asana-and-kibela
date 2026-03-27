@@ -1,0 +1,8 @@
+name: プロジェクト名（表示用）
+asana:
+  project_id: ""           # Asana プロジェクト GID
+  project_url: ""          # https://app.asana.com/0/{project_id}
+kibela:
+  group_id: ""             # Kibela 投稿先グループ ID
+  group_url: ""            # https://{team}.kibe.la/groups/{group_id}
+  folder: ""               # 任意のフォルダ名（省略可）

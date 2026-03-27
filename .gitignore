@@ -1,0 +1,11 @@
+.env
+projects/*/*/session.md
+
+# 個別プロジェクト（_template 以外）
+projects/*/
+!projects/_template/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+tmp/
